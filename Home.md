@@ -1,25 +1,25 @@
-Welcome to the KappCave Community's Rules & Other Info!
+### Welcome to the KappCave Community's Rules & Other Info!
 
-* This community plays TRAP, Chill, and EDM. Other genres have a high chance of being skipped so please follow the guidelines.
+* This community plays **TRAP, Chill,** and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
 
-* Ear Rape songs result in a permanent ban from the Community, even if only queued.
+* Ear Rape songs result in a **permanent ban** from the Community, even if only queued.
 
-* Hardstyle songs have a high chance of getting skipped.
+* **Hardstyle** songs have a high chance of getting skipped.
 
-* Nightcore songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
+* **Nightcore** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
 
-Quick Links
+## Quick Links
 
 This Page: 
 
-Do Nots: 
-Skipping: 
-Song Length: 
-Producers/Promoters: 
-NSFW Policy: 
-Miscellaneous: 
+* **Do Nots:** 
+* **Skipping:** 
+* **Song Length:** 
+* **Producers/Promoters:** 
+* **NSFW Policy:** 
+* **Miscellaneous:**
 
-Do Nots
+## Do Nots
 
 Please refrain from doing any of the following:
 
@@ -40,14 +40,14 @@ Please refrain from doing any of the following:
 * Play Amv's(Spoilers and often dont use the music title)
 * **Troll songs**
 
-Queue Info
+## Queue Info
 
 * We recommend queuing more than 1 song to prevent losing your spot in case your troll/kappa song is removed.
 * Kappa and troll songs are not allowed
 * If you have 2 kappa/troll songs in a row you will be removed from queue.
 * Queuing a hate speech or racist song will result in a permanent ban with no warning
 
-Song Skipping
+## Song Skipping
 
 * Mods will always remove earrape and anything that isn't music from the queue.
 * Songs below a certain threshold of quality will be removed from queue without warning.
@@ -63,25 +63,25 @@ Song Skipping
 
 * * If the song has been played in the last 4 hours the song can be skipped without warning.
 
-Song Length
+#Song Length
 
 * Songs may not be longer than 6 minutes and 30 seconds.
 * We highly prefer that you keep your songs under 6 minutes. We understand that some songs will go past this limit.
 
-For Producers
+#For Producers
 
 **Producers are not allowed to play their music in our room.**
 
-SFW policy:
+#SFW policy:
 
 We want to keep our community Safe For Work(SFW) so any songs deemed Not Safe For Work(NSFW) are not allowed.
 
-NSFW: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
+> NSFW: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
 
-Banned nsfw channels: WaifuWednesday/HentaiDude
+* Banned nsfw channels: WaifuWednesday/HentaiDude
 * Breaking this rule can result in a permanent ban from the community. This also applies to chat and user avatars!
 
-Miscellaneous
+## Miscellaneous
 
 * Posting images in chat requires 100 dubs, Unless you're given a role higher than default user.
 * English is the only allowed language in chat.
