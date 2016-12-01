@@ -52,13 +52,6 @@ Please refrain from doing any of the following:
 * Mods will always remove earrape and anything that isn't music from the queue.
 * Songs below a certain threshold of quality will be removed from queue without warning.
 * If a mod removes your song and you lose your spot as a result, you will not get it back.
-
-* When songs reach a certain threshold of downvotes, they may be skipped
-
-  * 0 to 100 users = 5 downvotes
-  * 101 to 250 users = 10 downvotes
-  * 251 to 500 users = 15 downvotes
-  * 501+ users = 20 downvotes
 * Song History
 
   * If the song has been played in the last 4 hours the song can be skipped without warning.
