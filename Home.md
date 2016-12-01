@@ -76,7 +76,6 @@ We want to keep our community Safe For Work(**SFW**) so any songs deemed Not Saf
 
 ### Miscellaneous
 
-* Posting images in chat requires 100 dubs, unless you're given a role higher than default user.
 * English is the only allowed language in chat.
 * Keep the spam to a minimum. This includes emote spam.
 * Trying to evade a ban will result in all accounts being permanently banned.
