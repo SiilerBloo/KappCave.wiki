@@ -10,14 +10,14 @@
 
 ### Quick Links
 
-This Page: https://git.io/v1sCT
+This Page: https://git.io/v1ZfB
 
-* **Do Nots:** https://git.io/v1sCT#do-nots
-* **Skipping:** https://git.io/v1sCT#song-skipping
-* **Song Length:** https://git.io/v1sCT#song-length
-* **Producers:** https://git.io/v1sCT#for-producers
-* **NSFW Policy:** https://git.io/v1sCT#sfw-policy
-* **Miscellaneous:** https://git.io/v1sCT#miscellaneous
+* **Do Nots:** https://git.io/v1ZfB#do-nots
+* **Skipping:** https://git.io/v1ZfB#song-skipping
+* **Song Length:** https://git.io/v1ZfB#song-length
+* **Producers:** https://git.io/v1ZfB#for-producers
+* **NSFW Policy:** https://git.io/v1ZfB#sfw-policy
+* **Miscellaneous:** https://git.io/v1ZfB#miscellaneous
 
 ### Do Nots
 
