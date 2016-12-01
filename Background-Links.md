@@ -1,3 +1,7 @@
+### Quick Links
+
+This Page: https://git.io/v1GHb
+
 ##List with all links to BG galleries.
 Snaky: https://imgur.com/a/iQ8rh
 
