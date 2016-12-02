@@ -84,4 +84,4 @@ We want to keep our community Safe For Work(**SFW**) so any songs deemed Not Saf
 
 **Arguing With Staff**
 
-> We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please PM a Manager or Snaky. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the mods you will face **punishment even if you are a resident dj.**
+> We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please PM a Manager or above. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the mods you will face **punishment even if you are a resident dj.**
