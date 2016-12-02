@@ -4,7 +4,7 @@
 
 * Ear Rape songs result in a **permanent ban** from the Community, even if only queued.
 
-* **Hardstyle** and **Hardcore** songs are not allowed and will skipped.
+* **Hardstyle** and **Hardcore** songs are not allowed and will be skipped.
 
 * **Nightcore** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
 
