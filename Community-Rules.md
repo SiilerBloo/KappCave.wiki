@@ -35,7 +35,7 @@ Please refrain from doing any of the following:
 * Baiting other users into breaking rules.
 * Advertising your community
 * Advertising other music sites
-* Play Amv's(Spoilers and often dont use the music title)
+* Play Amv's
 * **Troll songs**
 
 ### Queue Info
