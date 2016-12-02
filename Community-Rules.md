@@ -36,7 +36,6 @@ Please refrain from doing any of the following:
 * Advertising your community
 * Advertising other music sites
 * Play songs where the main language isn't English (snippets and samples are fine)
-* Playing any music you have created. **See Producers**
 * Play Amv's(Spoilers and often dont use the music title)
 * **Troll songs**
 
