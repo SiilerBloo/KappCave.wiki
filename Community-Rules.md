@@ -62,7 +62,7 @@ Please refrain from doing any of the following:
 
 ###For Producers
 
-**Producers are not allowed to play their music in our room.**
+* We do allow Producers. But only with permission from a Manager and above. If you do not have permission from a manager or above then your song will be removed from queue. To get permission, PM a manager+ and wait for them to either add you to the ** Producer list ** Or Decline you as Producer.
 
 ###SFW policy:
 
