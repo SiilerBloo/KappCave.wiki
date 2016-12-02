@@ -54,10 +54,6 @@ Please refrain from doing any of the following:
 
   * If the song has been played in the last 4 hours the song can be skipped without warning.
 
-###Song Length
-
-* Songs may not be longer than **6 minutes and 30 seconds.**
-* We highly prefer that you keep your songs under 6 minutes. We understand that some songs will go past this limit.
 
 ###For Producers
 
