@@ -8,6 +8,10 @@
 
 * **Nightcore** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
 
+### [Updates]
+
+> We allow **hardstyle** now, No hardcore.
+> Songs with another main language are allowed now. (this have to be on theme tho)
 ### Quick Links
 
 This Page: https://git.io/v1ZfB
