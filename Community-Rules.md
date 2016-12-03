@@ -86,7 +86,6 @@ We want to keep our community Safe For Work(**SFW**) so any songs deemed Not Saf
 
 > We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please PM a Manager or above. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the mods you will face **punishment even if you are a resident dj.**
 
-**Complaints & Suggestions**
+###Complaints & Suggestions
 
-We want to run this community together with everyone, and to make sure your opinions are heard we made a public dicord.
-If you have any complaint about either Discord or the room please give us the heads up there. The same goes for suggestions. However if you have a personal complaint about a moderater please pm a manager, co-owner or creator (Like mentioned above).
+We want to run this community together with everyone and to make sure your opinions are heard, we made a public dicord for that. If you have any complaint about either Discord or the Dubtrack room please give us the heads up there. The same goes for suggestions. However if you have a personal complaint about a moderater please pm a manager, co-owner or creator (Like mentioned above).
