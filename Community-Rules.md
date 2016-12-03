@@ -10,8 +10,8 @@
 
 ### [Updates]
 
-> We allow **hardstyle** now, No hardcore.
-> Songs with another main language are allowed now. (this have to be on theme tho)
+1. We allow **hardstyle** now, No hardcore.
+2. Songs with another main language are allowed now. (this have to be on theme tho)
 
 ### Quick Links
 
