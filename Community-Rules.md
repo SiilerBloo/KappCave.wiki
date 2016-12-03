@@ -12,6 +12,7 @@
 
 > We allow **hardstyle** now, No hardcore.
 > Songs with another main language are allowed now. (this have to be on theme tho)
+
 ### Quick Links
 
 This Page: https://git.io/v1ZfB
