@@ -56,9 +56,7 @@ Please refrain from doing any of the following:
 * Songs below a certain threshold of quality will be removed from queue without warning.
 * If a mod removes your song and you lose your spot as a result, you will not get it back.
 * Song History
-
   * If the song has been played in the last 4 hours the song can be skipped without warning.
-
 
 ###For Producers
 
