@@ -11,7 +11,7 @@
 ### [Updates]
 
 1. We allow **hardstyle** now, No hardcore.
-2. Songs with another main language are allowed now. (this have to be on theme tho)
+2. Songs with another main language are allowed now. (they still have to be on theme)
 
 ### Quick Links
 
