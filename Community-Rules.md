@@ -38,7 +38,6 @@ Please refrain from doing any of the following:
 * Impersonating other users.
 * Harassing other users.
 * Using text bots.
-* Baiting other users into breaking rules.
 * Advertising your community
 * Advertising other music sites
 * Play Amv's
@@ -64,7 +63,7 @@ Please refrain from doing any of the following:
 
 * We do allow Producers in our room. But only with permission from a Manager and above. If you do not have permission from a manager or above then your song will be removed from queue. To get permission, PM a manager+ and wait for them to either add you to the **Producer list** Or Decline you as Producer.
 
-> Do not Advertise your songs, Just play them but dont spam chat with them.
+> Do not Advertise your songs in chat, Just play them.
 
 ###SFW policy:
 
