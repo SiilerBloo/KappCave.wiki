@@ -10,8 +10,9 @@
 
 ## [Updates]
 
-1. We allow **hardstyle** now, No hardcore.
-2. Songs with another main language are allowed now. (they still have to be on theme)
+1. Skipping system.
+2. We allow **hardstyle** now, No hardcore.
+3. Songs with another main language are allowed now. (they still have to be on theme)
 
 ### Quick Links
 
@@ -57,6 +58,7 @@ Please refrain from doing any of the following:
 * If a mod removes your song and you lose your spot as a result, you will not get it back.
 * Song History
   * If the song has been played in the last 4 hours the song can be skipped without warning.
+* If the Downvotes reach 10% of the total registered people in the room.
 
 ###For Producers
 
