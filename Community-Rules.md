@@ -10,9 +10,7 @@
 
 ## [Updates]
 
-1. Skipping system.
-2. We allow **hardstyle** now, No hardcore.
-3. Songs with another main language are allowed now. (they still have to be on theme)
+1. X-Mas songs have a chance of getting skipped, on theme or not. If a mod does not agree with its quallity it gets skipped without discussion. Don't complain if it gets skipped, you will not get spot back. 
 
 ### Quick Links
 
